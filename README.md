@@ -3,8 +3,8 @@
 <p align="center">
   <a href="README_EN.md">🌐 English README</a> ·
   <a href="https://interview.redboook.cn/?utm_source=github&utm_medium=ai_interviewer_top">🎙️ 免费免 Key 在线开练（每天免费 8 场）</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/">📘 15 岗位大厂经历深挖题库</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/radar/">📡 职势雷达</a> ·
+  <a href="https://oubacareer.com/interview-prep/">📘 15 岗位大厂经历深挖题库</a> ·
+  <a href="https://oubacareer.com/radar/">📡 职势雷达</a> ·
   <a href="https://github.com/ouxxyy/ouba-classmate">⭐ 合集主仓 ouba-classmate</a>
 </p>
 

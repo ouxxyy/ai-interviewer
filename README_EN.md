@@ -3,7 +3,7 @@
 <p align="center">
   <a href="README.md">🇨🇳 中文文档</a> ·
   <a href="https://interview.redboook.cn/en/">🎙️ Launch Free Online App (No API Key Needed)</a> ·
-  <a href="https://ouxxyy.github.io/ouba-classmate/interview-prep/">📘 15-Role Deep-Dive Question Bank</a> ·
+  <a href="https://oubacareer.com/interview-prep/">📘 15-Role Deep-Dive Question Bank</a> ·
   <a href="https://github.com/ouxxyy/ouba-classmate">⭐ Main Suite (ouba-classmate)</a>
 </p>
 
@@ -12,7 +12,7 @@
 ## 🚀 Try Free Right Now (Zero Setup, No API Key Required)
 
 - 🌐 **Free Hosted Web App**: **[https://interview.redboook.cn/en/](https://interview.redboook.cn/en/)** (Free daily quota per visitor; optional bring-your-own API key for unlimited sessions)
-- 📚 **15 Role Deep-Dive Guides**: [Software Engineer](https://ouxxyy.github.io/ouba-classmate/interview-prep/software-engineer-en/) · [AI PM](https://ouxxyy.github.io/ouba-classmate/interview-prep/ai-pm/) · [LLM Algorithm](https://ouxxyy.github.io/ouba-classmate/interview-prep/llm-algorithm/) · [Backend Java/Go](https://ouxxyy.github.io/ouba-classmate/interview-prep/backend-java/)
+- 📚 **15 Role Deep-Dive Guides**: [Software Engineer](https://oubacareer.com/interview-prep/software-engineer-en/) · [AI PM](https://oubacareer.com/interview-prep/ai-pm/) · [LLM Algorithm](https://oubacareer.com/interview-prep/llm-algorithm/) · [Backend Java/Go](https://oubacareer.com/interview-prep/backend-java/)
 
 ## ⚡ Install as an Agent Skill (Claude Code / Cursor / Codex)
 
@@ -29,4 +29,4 @@ npx skills add ouxxyy/ouba-classmate --skill ai-interviewer
 ## 🔗 Full Career Engineering Ecosystem
 - **Main Skills Suite**: [ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)
 - **Deterministic Resume vs. JD Matcher (MCP)**: [ouxxyy/jd-resume-match](https://github.com/ouxxyy/jd-resume-match)
-- **Live Hiring Radar**: [ouxxyy.github.io/ouba-classmate/radar/](https://ouxxyy.github.io/ouba-classmate/radar/)
+- **Live Hiring Radar**: [ouxxyy.github.io/ouba-classmate/radar/](https://oubacareer.com/radar/)
