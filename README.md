@@ -21,10 +21,21 @@ Chinese voice mock interview and interview preparation.
 
 **开始使用：** [在线 AI 面试陪练](https://interview.redboook.cn/) · [岗位练习](https://interview.redboook.cn/roles/) · [本地运行 / Skill](#quick-start)。
 
-**使用边界：** 在线版默认免费，无需注册或自备 API Key；每访客每天 3 场，另有共享额度与繁忙保护。默认模型费用由本站承担；自备百炼时由自己的账号承担。材料与音频会发送至当前模型服务，不预测录用结果。
+**使用边界：** 在线版默认免费，无需注册或自备 API Key；每访客每天 8 场、每 IP 每天 30 场，另有全站共享额度与繁忙保护。默认模型费用由本站承担；自备百炼时由自己的账号承担。材料与音频会发送至当前模型服务，不预测录用结果。
 
 [按任务浏览欧八同学的全部工具](https://github.com/ouxxyy/ouba-classmate#按需求找)；如果本项目有帮助，欢迎收藏当前仓库。
 <!-- discovery:end -->
+
+<!-- facts:start -->
+### 30 秒速览（At a Glance · 更新于 2026-12-08）
+
+| 维度 | 真实能力与边界 |
+| --- | --- |
+| 在线免费体验 | [interview.redboook.cn](https://interview.redboook.cn/?utm_source=github&utm_medium=readme_facts) 免注册、免 API Key，**每访客每天 8 场 / 每 IP 每天 30 场**（受全站共享额度限制） |
+| 面试结构 | **1 轮自我介绍 + 3 道经历深挖题**，5 维 3 档原话引用点评 + 初答/重答对比，支持中英双语 |
+| 配套深挖题库 | [15 岗位大厂深挖追问库（oubacareer.com）](https://oubacareer.com/interview-prep/) · [5 类岗位即刻开练页](https://interview.redboook.cn/roles/) |
+| 开源协议与安装 | MIT 开源；`npx skills add ouxxyy/ouba-classmate --skill ai-interviewer`（终端 1 秒加星：`gh api -X PUT /user/starred/ouxxyy/ai-interviewer`） |
+<!-- facts:end -->
 
 <!-- hero:start -->
 
@@ -101,7 +112,7 @@ https://github.com/user-attachments/assets/485891d3-e4d4-436b-b4db-4e98593061ba
 
 打开 [欧八面试陪练](https://interview.redboook.cn/)，确认使用告知，填写岗位 JD、真实经历和求职阶段，即可开始练习。默认使用本站提供的 OpenAI 服务，Key 仅保存在服务端，不发送给浏览器。
 
-- **免费额度：** 每访客每天 3 场、每 IP 每天 10 场；全站每天最多 100 场、1000 次上游调用，同时最多 4 次调用，每场最多 80 次。日额度在北京时间 08:00 重置；额度不足或繁忙时会提示稍后再试，不向访客收费。
+- **免费额度：** 每访客每天 8 场、每 IP 每天 30 场；全站每天最多 100 场、1000 次上游调用，同时最多 4 次调用，每场最多 80 次。日额度在北京时间 08:00 重置；额度不足或繁忙时会提示稍后再试，不向访客收费。
 - **语音方式：** 问题由 AI 合成朗读；免费模式在点击“说完了”后转写回答，不是边说边转写，也可使用文字回答。
 - **可选自备百炼：** 在「模型配置」中保存自己的阿里百炼 Key（北京地域）后，新建场次优先使用百炼，费用由自己的阿里云账号承担。已开始的场次保持原提供方；百炼失败不会自动改用共享 Key。
 - **费用边界：** 免费指本站在线版对访客免费，模型消耗由本站账户承担；不代表 OpenAI API、云服务器或自行部署免费，也不承诺永久或无限额度。
@@ -194,7 +205,7 @@ npm run validate -- <file.json> <contract-name>       # 独立契约校验 CLI
 
 ### 可以免安装使用吗？
 
-可以。[在线版](https://interview.redboook.cn/) 默认免费，无需 API Key，每访客每天 3 场，另有共享额度限制；自备百炼是可选项。也可以按 [快速开始](#quick-start) 在本地运行，自行承担模型费用。
+可以。[在线版](https://interview.redboook.cn/) 默认免费，无需 API Key，每访客每天 8 场、每 IP 每天 30 场，另有全站共享额度限制；自备百炼是可选项。也可以按 [快速开始](#quick-start) 在本地运行，自行承担模型费用。
 
 ### 本地运行意味着语音不会发往云端吗？
 
@@ -210,7 +221,7 @@ npm run validate -- <file.json> <contract-name>       # 独立契约校验 CLI
 
 Choose [English interview practice](https://interview.redboook.cn/en/) or open the homepage to follow your browser language. You can also choose 中文 or English before starting a session. Practice a self-introduction and experience questions from a job description and your work history. It asks follow-up questions, quotes answer evidence in feedback and compares one retry.
 
-See [Quick start](#quick-start). The hosted website is free to try without an API key: 3 sessions per visitor per day, subject to shared limits. The site operator pays for the default OpenAI service; optional DashScope BYOK uses your own account and billing. Free voice mode transcribes after you submit an answer. Self-hosting still requires your own model credentials and costs. Required text and audio are sent to the selected cloud model. Full-session human-microphone validation and quality calibration remain incomplete.
+See [Quick start](#quick-start). The hosted website is free to try without an API key: 8 sessions per visitor per day (30 per IP), subject to shared limits. The site operator pays for the default OpenAI service; optional DashScope BYOK uses your own account and billing. Free voice mode transcribes after you submit an answer. Self-hosting still requires your own model credentials and costs. Required text and audio are sent to the selected cloud model. Full-session human-microphone validation and quality calibration remain incomplete.
 
 <!-- suite-matrix:start -->
 
